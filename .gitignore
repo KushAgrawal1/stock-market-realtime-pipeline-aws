@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# AWS credentials - NEVER push these
+.aws/
+*.pem
+*.key
+
+# Lambda zip files
+*.zip
+output.json
+
+# Environment variables
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.DS_Store
